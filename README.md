@@ -47,16 +47,6 @@ default_db_uri = "mysql+pymysql://username:password@host:port/database_name"
 4. Run the app
 <pre> streamlit run app.py </pre>
 
----
-
-## 🤝 Contributing
-I'm happy to hear your thoughts or ideas! Feel free to contact me with your ideas or collaboration.
-
-Reach me at:
-
-- 📧 Email: nvhnam01@gmail.com
-- 👨‍💻 Portfolio: https://nguyenviethoangnam.vercel.app/
----
 
 ## ⭐ Support the Project
 If you find this useful, feel free to star the repo and share it with others who might benefit!
